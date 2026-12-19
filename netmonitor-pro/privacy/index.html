@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NetMonitor Pro privacy policy</title>
+<style>body{font-family:system-ui,sans-serif;max-width:680px;margin:40px auto;padding:0 20px;line-height:1.6;color:#2B2320;background:#FFF8F2}h1{font-size:1.8em}h2{margin-top:1.6em}</style>
+</head><body>
+<h1>NetMonitor Pro privacy policy</h1>
+<p>Last updated: 19 December 2026</p>
+<p>NetMonitor Pro is a Windows desktop app made by an independent developer. It shows live internet speed, usage history, network adapter details, and optional speed tests. The source code is public at <a href="https://github.com/nikhil914/NetSpeedMeterV2">github.com/nikhil914/NetSpeedMeterV2</a>.</p>
+
+<h2>What the app collects</h2>
+<p>The developer collects nothing. NetMonitor Pro has no developer server and never receives your data.</p>
+<ul>
+<li>No account or sign-in.</li>
+<li>No ads, analytics, or tracking of any kind.</li>
+<li>No sale or sharing of usage history.</li>
+</ul>
+
+<h2>What stays on your device</h2>
+<p>These are stored only on your PC, in <code>%LOCALAPPDATA%\NetMonitorPro\</code>:</p>
+<ul>
+<li>Your settings, such as overlay position, theme, alerts, and selected network adapter.</li>
+<li>Usage history: daily and hourly totals, session logs, per-app usage estimates, speed-test results, and alert events.</li>
+<li>A local crash log, if the app hits an unexpected error.</li>
+</ul>
+<p>You can delete this data by uninstalling the app and removing the <code>NetMonitorPro</code> folder in Local AppData. Uninstalling from Windows Settings removes the program files. Local history is kept unless you delete that folder.</p>
+
+<h2>Network requests</h2>
+<p>Most monitoring stays on your PC. The app reads Windows network counters and adapter details locally. It makes an internet request only when you use a feature that needs one, or when the app checks for updates:</p>
+<ul>
+<li><strong>Speed test:</strong> downloads and uploads test data with <code>speed.cloudflare.com</code> and may fall back to <code>proof.ovh.net</code>. Like any web request, those services can see your IP address and the app user agent.</li>
+<li><strong>Latency test:</strong> sends ping requests to <code>8.8.8.8</code>, <code>1.1.1.1</code>, and <code>208.67.222.222</code>.</li>
+<li><strong>Public IP lookup:</strong> if you open Network Info or tap Lookup Public IP, the app asks <code>api.ipify.org</code> for your public IP address and shows it on your screen. The developer does not receive it.</li>
+<li><strong>Update check:</strong> the app asks <code>api.github.com</code> for the latest release. If you choose to install an update, it downloads the installer from GitHub.</li>
+</ul>
+<p>If you never run a speed test, never look up your public IP, and never check for updates, the app does not need those services for ordinary speed monitoring.</p>
+
+<h2>Windows features</h2>
+<ul>
+<li>If you turn on Launch on Startup, Windows stores a startup entry for the app under your user account.</li>
+<li>The overlay, tray icon, and optional taskbar window run only on your PC.</li>
+<li>Per-app usage is estimated locally from Windows process and connection information. It is not uploaded.</li>
+</ul>
+
+<h2>Children</h2>
+<p>NetMonitor Pro is a general utility and is not directed at children under 13. It collects no data from anyone.</p>
+
+<h2>Security</h2>
+<p>Local files stay in your Windows user profile. Network requests used by speed test, public IP lookup, and update check use HTTPS, except ICMP ping.</p>
+
+<h2>Changes</h2>
+<p>If this policy ever changes, the new version will be posted at this address with a new date.</p>
+
+<h2>Contact</h2>
+<p>Questions: open an issue at <a href="https://github.com/nikhil914/NetSpeedMeterV2/issues">github.com/nikhil914/NetSpeedMeterV2/issues</a>.</p>
+</body></html>
