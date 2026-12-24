@@ -4,14 +4,14 @@
 <style>body{font-family:system-ui,sans-serif;max-width:680px;margin:40px auto;padding:0 20px;line-height:1.6;color:#2B2320;background:#FFF8F2}h1{font-size:1.8em}h2{margin-top:1.6em}</style>
 </head><body>
 <h1>Sayyara privacy policy</h1>
-<p>Last updated: 23 December 2026</p>
+<p>Last updated: 24 December 2026</p>
 <p>Sayyara is an Android app made by an independent developer. It records fuel, charging and car costs for drivers in the UAE. It is not a government app and does not represent any government entity.</p>
 <h2>What the developer collects</h2>
 <p>The developer has no server and never receives your records.</p>
 <ul>
 <li>No account or sign-in.</li>
 <li>No ads, and no advertising ID.</li>
-<li>No analytics or crash reporting added by the developer. One Google library sends its own diagnostics to Google (see Receipt scan).</li>
+<li>No analytics or crash reporting added by the developer. Google libraries send their own technical data to Google (see Receipt scan and Updates).</li>
 </ul>
 <h2>What stays on your device</h2>
 <p>These are stored only in the app's own storage on your phone:</p>
@@ -30,11 +30,14 @@
 <h2>Receipt scan</h2>
 <p>When you scan a receipt you pick one photo, and the text is read on your phone. The photo is not uploaded and the app does not keep a copy. The text reader is Google's ML Kit, which sends Google diagnostics and usage data: device and app information, an installation identifier, performance figures and error codes. It does not send the photo or its text. See <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google's ML Kit data disclosure</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 <h2>In the car</h2>
+<p>From version 0.2.4 the phone app has no Android Auto screens and no location or car permission. In version 0.2.3 and earlier, and in the separate app for cars with Android built in:</p>
 <ul>
 <li>With Android Auto, and only if you have allowed the permission in Android settings, Sayyara uses your phone's last known location to sort nearby fuel stations. It is used in memory, is not saved and is not sent to the developer. On phones with Google Play services the location comes from Google's location service.</li>
 <li>If your car shares them and you allow it, the app reads the fuel level, odometer and speed to notice a refuel. The readings stay on the device. A fill-up is saved only when you confirm it.</li>
 <li>If you choose Navigate for a station, the station's position is passed to your navigation app.</li>
 </ul>
+<h2>Notifications</h2>
+<p>If you allow notifications, reminders are worked out and shown on your phone. Nothing is sent to a server.</p>
 <h2>Backups and sharing</h2>
 <ul>
 <li>If Android backup is on for your device, Android may include Sayyara's records in your own device backup under your Google account, and may copy them when you move to a new phone. The developer cannot see that backup.</li>
@@ -43,7 +46,7 @@
 <li>Pay by SMS opens your messages app with the plate, zone and hours filled in. Nothing is sent until you press send there.</li>
 </ul>
 <h2>Updates</h2>
-<p>Copies installed from Google Play ask the Play app on your phone whether a newer version is available. Copies installed from GitHub may ask GitHub for the latest version number instead. The app can also check for new monthly fuel prices. None of these requests include your records.</p>
+<p>Copies installed from Google Play ask the Play app on your phone whether a newer version is available. Google Play then receives device details and the app version. In version 0.2.3 and earlier, copies installed from GitHub may ask GitHub for the latest version number instead, and the app may look for new monthly fuel prices. None of these requests include your records.</p>
 <h2>Security</h2>
 <p>Records are kept in Android's app-private storage, which other apps cannot read. All network requests use HTTPS.</p>
 <h2>Keeping and deleting your data</h2>
