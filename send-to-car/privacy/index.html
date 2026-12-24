@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Send to Car privacy policy</title>
+<style>body{font-family:system-ui,sans-serif;max-width:680px;margin:40px auto;padding:0 20px;line-height:1.6;color:#2B2320;background:#FFF8F2}h1{font-size:1.8em}h2{margin-top:1.6em}</style>
+</head><body>
+<h1>Send to Car privacy policy</h1>
+<p>Last updated: 24 December 2026</p>
+<p>Send to Car is an Android app made by an independent developer. You install it on your phone and on your car's Android head unit. When you share a place on the phone, the car shows it and opens your navigation app. This policy covers version 1.0.0 and later.</p>
+<h2>What the developer collects</h2>
+<p>Nothing. The developer runs no server and never receives your places, your pairing code or anything else.</p>
+<ul>
+<li>No account or sign-in.</li>
+<li>No ads, analytics, crash reporting or tracking by the app.</li>
+<li>No advertising ID.</li>
+<li>The app does not read your GPS location on either device.</li>
+</ul>
+<h2>How a place gets from your phone to your car</h2>
+<p>The phone and the car are paired with an 8-character code that the car makes and shows as a QR code. Each place is sent in three ways at once, and the car keeps the first copy that arrives:</p>
+<ul>
+<li><b>Wi-Fi:</b> directly from the phone to the car over your local network or the phone's hotspot. It does not go through the internet.</li>
+<li><b>Bluetooth:</b> directly from the phone to the device you picked as your car.</li>
+<li><b>Internet relay:</b> through the public ntfy.sh service, so a place still arrives when the car is on a different network. Before a message leaves the phone it is encrypted (AES-GCM) with a key made from your pairing code, which only your phone and car know. ntfy.sh sees only encrypted text, the topic name (a hash, not your code), the time and your IP address. ntfy.sh keeps messages for about 12 hours and its server logs for up to 60 days. See the <a href="https://docs.ntfy.sh/privacy/">ntfy.sh privacy policy</a>. You can turn the relay off on the car (Settings, Receiver).</li>
+</ul>
+<p>A message contains the place's coordinates or address, its name, the pairing code, a random message ID and the time it was sent.</p>
+<h2>Map links</h2>
+<p>If you share a short map link (for example a maps.app.goo.gl link), the phone opens that link on its own server to find the full address, just as a browser would when you tap it. That server sees your IP address and the link.</p>
+<h2>Pairing QR scanner</h2>
+<p>On the phone, "Scan the car's QR code" uses Google's code scanner in Google Play services. The camera image is processed on your phone and the app never gets camera access. Google may collect diagnostic and usage data about the scanner, as described in <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google's ML Kit data disclosure</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. You can type the code by hand instead.</p>
+<h2>What stays on your devices</h2>
+<p>These are stored only in the app's own storage:</p>
+<ul>
+<li>On the car: the last 30 places received, up to 30 saved places, the pairing code and your settings.</li>
+<li>On the phone: the pairing code, the car's last known IP address, the name and address of the Bluetooth device you picked as your car, and your settings.</li>
+<li>On both: a log of the last 400 events (for example "place received via Wi-Fi"), which can include place names, IP addresses and Bluetooth device names. It is used to find problems and never leaves the device unless you send a report (see below).</li>
+</ul>
+<p>You can clear the car's list of places in Destinations. Uninstalling the app or clearing its storage deletes everything. Send to Car keeps its data out of Google cloud backup and device-to-device transfers.</p>
+<h2>Diagnostics report</h2>
+<p>If you tap a report button, the app builds a report with the Android version, device model, network and Bluetooth state (including IP addresses and paired device names), the last places and the event log. It is shown on screen as QR codes, shared through Android's share sheet to the app you choose, or sent to your own phone through the encrypted relay. It is never sent automatically.</p>
+<h2>Permissions</h2>
+<ul>
+<li><b>Bluetooth</b> (nearby devices): to send to and receive from your car. On Android 11 and older phones, Android requires location permission to look for Bluetooth devices. The app does not read your location.</li>
+<li><b>Notifications</b>: to show the place that arrived and that the car receiver is running.</li>
+<li><b>Display over other apps</b> (car, optional): to show the "Navigate to" card while another app is open.</li>
+<li><b>Notification access</b> (car, optional): lets Android restart the receiver. The app reads no notifications.</li>
+<li><b>Storage</b> (car, Android 12 and older): to read a place sent to the car as a text file by Bluetooth file transfer, only when you tap that button.</li>
+</ul>
+<h2>Children</h2>
+<p>Send to Car is meant for drivers and is not directed at children under 13. The developer collects no data from anyone.</p>
+<h2>Security</h2>
+<p>Data is kept in Android's app-private storage, which other apps cannot read. The internet relay is encrypted end to end and uses HTTPS. Wi-Fi delivery stays on your local network; anyone sending to your car must know the pairing code.</p>
+<h2>Changes</h2>
+<p>If this policy ever changes, the new version will be posted at this address with a new date.</p>
+<h2>Contact</h2>
+<p>Questions: email the developer at the contact address shown on the Google Play listing.</p>
+</body></html>
